@@ -471,7 +471,7 @@ function vQuiz() {
     return `<section class="study"><div class="sum"><h1>Results</h1><div><span class="n">${Q.score}/${Q.items.length}</span><p class="mute">${esc(Q.title)}</p></div>
     ${Q.wrong.length ? `<div class="box" style="text-align:left"><h3>To review</h3>${Q.wrong.map(id => `<p style="margin-top:8px"><span class="de">${rich(CI[id].de)}</span><br><span class="mute">${esc(CI[id].en)}</span></p>`).join('')}</div>
     <button class="btn wide" data-act="retryWrong">Retry ${Q.wrong.length} missed</button>` : '<p>No mistakes. Excellent!</p>'}
-    <button class="btn pri wide" data-act="endQuiz">Xong</button></div></section>`;
+    <button class="btn pri wide" data-act="endQuiz">Done</button></div></section>`;
   }
   const c = CI[Q.items[Q.i]], u = UI[c.u], A = Q.answered, L = Q.last;
   let body;

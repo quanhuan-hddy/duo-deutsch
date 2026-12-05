@@ -1,5 +1,5 @@
 // Offline cache for LernBuch. Bump VERSION whenever any file changes, so phones fetch the new files.
-const VERSION = 'lernbuch-v1';
+const VERSION = 'lernbuch-v2';
 const FILES = [
   './',
   'index.html',
